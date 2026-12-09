@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annalyn Belen | Portfolio</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #667085;
+      --accent: #2563eb;
+      --soft: #eef4ff;
+      --line: #dfe5ee;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 80px 8%;
+      background: var(--soft);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 70px;
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      margin-left: 22px;
+    }
+
+    .brand { font-weight: bold; font-size: 1.2rem; }
+    .hero { max-width: 760px; }
+    h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1; margin: 0 0 20px; }
+    h2 { font-size: 2rem; margin-top: 0; }
+    .hero p { color: var(--muted); font-size: 1.2rem; }
+
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 20px;
+      color: white;
+      background: var(--accent);
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 70px 8%; max-width: 1100px; margin: auto; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+
+    .card h3 { margin-top: 0; }
+    .muted { color: var(--muted); }
+    .skills span {
+      display: inline-block;
+      padding: 8px 12px;
+      margin: 5px;
+      background: var(--soft);
+      border-radius: 5px;
+    }
+
+    footer {
+      padding: 30px 8%;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; gap: 15px; flex-direction: column; }
+      nav a { margin: 0 14px 0 0; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">Annalyn Belen</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <p>Professional Portfolio</p>
+      <h1>Hello, I’m Annalyn Belen.</h1>
+      <p>[Add your professional headline from LinkedIn here.]</p>
+      <a class="button" href="https://www.linkedin.com/in/annalyn-belen-8a729121b/" target="_blank">
+        View my LinkedIn
+      </a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p class="muted">
+      [Add your LinkedIn About section here. Describe your experience,
+      strengths, interests, and professional goals.]
+    </p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>[Job Title]</h3>
+        <p><strong>[Company Name]</strong> · [Dates]</p>
+        <p class="muted">[Brief description of your responsibilities and achievements.]</p>
+      </article>
+
+      <article class="card">
+        <h3>[Previous Job Title]</h3>
+        <p><strong>[Company Name]</strong> · [Dates]</p>
+        <p class="muted">[Brief description of your responsibilities and achievements.]</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>[Skill 1]</span>
+      <span>[Skill 2]</span>
+      <span>[Skill 3]</span>
+      <span>[Skill 4]</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let’s Connect</h2>
+    <p class="muted">You can learn more about my professional background on LinkedIn.</p>
+    <a class="button" href="https://www.linkedin.com/in/annalyn-belen-8a729121b/" target="_blank">
+      Connect on LinkedIn
+    </a>
+  </section>
+
+  <footer>© 2026 Annalyn Belen. All rights reserved.</footer>
+</body>
+</html>
